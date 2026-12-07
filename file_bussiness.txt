@@ -1,0 +1,113 @@
+BUSINESS SCENARIO: RETAIL STORE SALES ANALYSIS
+
+Business Name: SmartMart Retail Industry: Retail / Supermarket Business
+Type: Multi-branch grocery and daily-needs store
+
+1.  BUSINESS BACKGROUND SmartMart Retail operates three stores in
+    Nagpur. The company sells groceries, beverages, personal-care
+    products, and household items. Management wants to understand sales
+    performance, customer buying patterns, product profitability, and
+    branch performance.
+
+2.  BUSINESS PROBLEM The management team has noticed that sales change
+    from month to month. However, they do not know:
+
+-   Which product category generates the highest revenue?
+-   Which city branch performs best?
+-   Which products have low sales?
+-   Which payment method do customers use most?
+-   How do discounts affect profit?
+-   Which months have the highest and lowest sales?
+
+3.  BUSINESS OBJECTIVE Analyze the sales data and prepare a dashboard
+    that helps management make better decisions. The dashboard should
+    show total sales, total profit, total orders, units sold, average
+    order value, sales by month, sales by category, branch-wise
+    performance, and payment-method distribution.
+
+4.  DATASET DETAILS Each row represents one customer order line. The
+    dataset contains these fields: Order_ID - Unique order number
+    Order_Date - Date of the order (YYYY-MM-DD) Branch - Store branch
+    City - City where the branch is located Customer_ID - Unique
+    customer number Customer_Type - Regular or New Category - Product
+    category Product - Product name Quantity - Number of units sold
+    Unit_Price - Selling price per unit in rupees Unit_Cost - Cost per
+    unit in rupees Discount_Pct - Discount percentage Payment_Method -
+    Cash, UPI, Card, or Wallet
+
+5.  SAMPLE DATA
+    Order_ID|Order_Date|Branch|City|Customer_ID|Customer_Type|Category|Product|Quantity|Unit_Price|Unit_Cost|Discount_Pct|Payment_Method
+    SM1001|2026-01-03|Dharampeth|Nagpur|C001|Regular|Grocery|Rice
+    5kg|2|420|340|5|UPI SM1002|2026-01-04|Manish
+    Nagar|Nagpur|C002|New|Beverages|Orange Juice|3|110|72|0|Cash
+    SM1003|2026-01-05|Sadar|Nagpur|C003|Regular|Personal
+    Care|Shampoo|2|185|125|10|Card
+    SM1004|2026-01-07|Dharampeth|Nagpur|C004|New|Household|Detergent|4|145|105|5|UPI
+    SM1005|2026-01-09|Manish Nagar|Nagpur|C005|Regular|Grocery|Wheat
+    Flour 5kg|1|260|205|0|Wallet
+    SM1006|2026-01-12|Sadar|Nagpur|C006|Regular|Beverages|Tea
+    Pack|2|160|112|5|Cash
+    SM1007|2026-01-15|Dharampeth|Nagpur|C007|New|Personal Care|Face
+    Wash|1|210|145|10|UPI SM1008|2026-01-18|Manish
+    Nagar|Nagpur|C008|Regular|Household|Floor Cleaner|2|125|82|0|Card
+    SM1009|2026-01-21|Sadar|Nagpur|C009|New|Grocery|Cooking Oil
+    1L|3|155|128|5|UPI
+    SM1010|2026-01-25|Dharampeth|Nagpur|C010|Regular|Beverages|Coffee|1|290|210|0|Cash
+    SM1011|2026-02-02|Manish Nagar|Nagpur|C011|Regular|Grocery|Rice
+    5kg|1|420|340|0|UPI
+    SM1012|2026-02-04|Sadar|Nagpur|C012|New|Household|Dishwash
+    Liquid|3|95|62|5|Wallet
+    SM1013|2026-02-06|Dharampeth|Nagpur|C013|Regular|Personal
+    Care|Shampoo|2|185|125|0|Card SM1014|2026-02-08|Manish
+    Nagar|Nagpur|C014|New|Beverages|Orange Juice|4|110|72|10|UPI
+    SM1015|2026-02-11|Sadar|Nagpur|C015|Regular|Grocery|Wheat Flour
+    5kg|2|260|205|5|Cash
+    SM1016|2026-02-14|Dharampeth|Nagpur|C016|New|Household|Detergent|2|145|105|0|UPI
+    SM1017|2026-02-17|Manish Nagar|Nagpur|C017|Regular|Personal
+    Care|Face Wash|3|210|145|5|Card
+    SM1018|2026-02-20|Sadar|Nagpur|C018|New|Beverages|Tea
+    Pack|1|160|112|0|Wallet
+    SM1019|2026-02-23|Dharampeth|Nagpur|C019|Regular|Grocery|Cooking Oil
+    1L|2|155|128|10|UPI SM1020|2026-02-26|Manish
+    Nagar|Nagpur|C020|Regular|Household|Floor Cleaner|3|125|82|5|Cash
+    SM1021|2026-03-01|Sadar|Nagpur|C021|New|Beverages|Coffee|2|290|210|5|Card
+    SM1022|2026-03-04|Dharampeth|Nagpur|C022|Regular|Grocery|Rice
+    5kg|3|420|340|10|UPI SM1023|2026-03-07|Manish
+    Nagar|Nagpur|C023|New|Personal Care|Shampoo|1|185|125|0|Cash
+    SM1024|2026-03-10|Sadar|Nagpur|C024|Regular|Household|Dishwash
+    Liquid|4|95|62|5|UPI
+    SM1025|2026-03-13|Dharampeth|Nagpur|C025|New|Beverages|Orange
+    Juice|2|110|72|0|Wallet SM1026|2026-03-16|Manish
+    Nagar|Nagpur|C026|Regular|Grocery|Wheat Flour 5kg|2|260|205|10|Card
+    SM1027|2026-03-19|Sadar|Nagpur|C027|New|Personal Care|Face
+    Wash|2|210|145|5|UPI
+    SM1028|2026-03-22|Dharampeth|Nagpur|C028|Regular|Household|Detergent|1|145|105|0|Cash
+    SM1029|2026-03-25|Manish Nagar|Nagpur|C029|Regular|Beverages|Tea
+    Pack|3|160|112|5|UPI
+    SM1030|2026-03-28|Sadar|Nagpur|C030|New|Grocery|Cooking Oil
+    1L|1|155|128|0|Card
+
+6.  TASKS FOR THE ANALYST
+
+7.  Import this text file into Excel or Power BI.
+
+8.  Split the data using the pipe (|) delimiter.
+
+9.  Set Order_Date to Date and Quantity, Unit_Price, Unit_Cost, and
+    Discount_Pct to numeric data types.
+
+10. Create a calculated Sales Amount: Sales Amount = Quantity *
+    Unit_Price * (1 - Discount_Pct / 100)
+
+11. Create Cost Amount: Cost Amount = Quantity * Unit_Cost
+
+12. Create Profit: Profit = Sales Amount - Cost Amount
+
+13. Build visuals for monthly sales, category sales, branch sales,
+    profit by category, and payment method.
+
+14. Write 3 business insights and 2 recommendations based on the
+    dashboard.
+
+NOTE This is a fictional practice scenario. All customers, orders, and
+business figures are sample data created for learning purposes.
